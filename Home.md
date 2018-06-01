@@ -23,7 +23,7 @@ This composite code pattern aims to query a knowledge base and obtain the desire
 
 # Video:
 
-* https://youtu.be/O4_eAFaYanY
+* 
 
 
 Overview:
