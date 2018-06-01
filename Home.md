@@ -44,16 +44,16 @@ The management of unstructured data is recognized as one of the major unsolved p
 
 # Included components:
 
-* IBM Data Science Experience: Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
+* [IBM Watson Studio](https://datascience.ibm.com/): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-* IBM Cloud Object Storage: An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market.
+* [IBM Cloud Object Storage](https://www.ibm.com/cloud/object-storage): An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market.
 
-* Watson Natural Language Understanding: An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
+* [Watson Natural Language Understanding](https://www.ibm.com/watson/services/natural-language-understanding/): An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
 
 
 # Featured Technologies:
 
-* Data Science: Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
+* [Data Science](https://medium.com/ibm-data-science-experience): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
 
-* Natural Language Processing: Application of computational techniques to the analysis and synthesis of natural language and speech.
+* [Natural Language Processing](https://researcher.watson.ibm.com/researcher/view_group.php?id=147): Application of computational techniques to the analysis and synthesis of natural language and speech.
 
