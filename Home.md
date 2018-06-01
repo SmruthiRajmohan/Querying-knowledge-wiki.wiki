@@ -1,68 +1,59 @@
 Welcome to the Querying-knowledge-wiki wiki!
 
-Short name: 
-Build a knowledge graph for documents.
+# Short name: 
+Querying a knowledge base for documents.
 
-Short Description:
-Use Watson NLU, python NLTK and IBM DSX to build a Knowledge Graph for documents containing tables and free-floating text. 
+# Short Description:
+Use Watson NLU, python NLTK and IBM DSX to query a Knowledge Base and obtain required answers to questions related to a domain specific document. 
 
-Introduction:
-This composite code pattern aims to use Watson Natural Language Understanding, Python NLTK, Orient DB, Node-RED and IBM Data Science Experience to build a complete analytics solution that generates insights for  analyzing the unstructured text content and correlating the information across various document sources
+# Introduction:
+This composite code pattern aims to query a knowledge base and obtain the desired answer to document-specific questions. This code pattern uses Waston Studio, Watson NLU and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
 
-Author:
+# Author:
 
-    Neha Setia
-
-
-Code:
-
-    https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/
+* Neha Setia
 
 
-Demo
+# Code:
 
-Video:
+* https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/
 
-    https://youtu.be/O4_eAFaYanY
+
+# Demo
+
+# Video:
+
+* https://youtu.be/O4_eAFaYanY
 
 
 Overview:
 
-This composite pattern uses a combination of other individual code patterns to derive insights from unstructured text content across various data sources. It is intended for developers who want a head start to build a complete end to end solution for such insights.
-This composite pattern demonstrates a methodology to derive insights with IBM Cloud, Watson services, Python NLTK, Orient DB and IBM Data Science experience using the below code patterns:
+This composite pattern uses a knowledge base out of domain specific documents in order to query and obtain the desired answer to document-specific questions. It uses Waston Studio, Watson NLU and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
+This composite pattern demonstrates a methodology to derive insights with IBM Cloud, Watson services, Python NLTK, Orient DB and IBM Data Science experience using the below code pattern:
 
-    Extend Watson text classification
+* [Build knowledge base with domain specific documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents)
 
-    Correlate documents
+# Flow:
+The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason being that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information simply don’t work when it comes to unstructured data.
 
-
-Flow:
-
-    The unstructured text data from the .docx files(HTML tables and free floating text) that need to be analyzed and correlated is extracted from the documents using custom python code.
-
-    The text is classified using NLU and also tagged using the code pattern - Extend Watson text classification
-
-    The text is correlated with other text using the code pattern - Correlate documents
-
-    The results are filtered using custom python code.
-
-    The knowledge graph is constructed.
+* The unstructured data is brought into a 3-tuple of entity-relationship-entity
+* A knowledge graph is built out of the obtained entities and relationship
+* Question is obtained and matched to entity and relationship pair
+* Answer is the result of the 3rd value in the 3-tuple obtained above
 
 
+# Included components:
 
-Included components:
+* IBM Data Science Experience: Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-    IBM Data Science Experience: Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
+* IBM Cloud Object Storage: An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market.
 
-    IBM Cloud Object Storage: An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market.
-
-    Watson Natural Language Understanding: An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
+* Watson Natural Language Understanding: An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
 
 
-Featured Technologies:
+# Featured Technologies:
 
-    Data Science: Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
+* Data Science: Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
 
-    Natural Language Processing: Application of computational techniques to the analysis and synthesis of natural language and speech.
-
+* Natural Language Processing: Application of computational techniques to the analysis and synthesis of natural language and speech.
 
